@@ -1,0 +1,1 @@
+Pasta de migrações do Alembic. Gere revisões com `alembic revision --autogenerate -m "mensagem"`.

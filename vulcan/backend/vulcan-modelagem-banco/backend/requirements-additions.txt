@@ -1,0 +1,1 @@
+# Não é necessário instalar pacote adicional: Alembic e SQLAlchemy já estão em requirements.txt.
